@@ -1,4 +1,4 @@
-function Perfil() {
+export default function Perfil() {
   return (
     <div className="container mt-4">
       <h2>Sobre el fútbol</h2>
@@ -10,4 +10,3 @@ function Perfil() {
   );
 }
 
-export default Perfil;

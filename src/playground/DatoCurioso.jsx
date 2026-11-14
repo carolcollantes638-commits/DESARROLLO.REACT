@@ -1,4 +1,4 @@
-function DatoCurioso() {
+export default function DatoCurioso() {
   return (
     <div className="alert alert-info m-4">
       <h4>Dato curioso</h4>
@@ -11,4 +11,3 @@ function DatoCurioso() {
   );
 }
 
-export default DatoCurioso;

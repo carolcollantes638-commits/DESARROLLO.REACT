@@ -1,4 +1,4 @@
-function Tarjeta() {
+export default function Tarjeta() {
   return (
     <div className="card m-4">
       <div className="card-body">
@@ -12,4 +12,3 @@ function Tarjeta() {
   );
 }
 
-export default Tarjeta;
