@@ -1,5 +1,6 @@
 
 
+import Contacto from "./components/Contacto";
 import Navbar from './components/Navbar';
 import Perfil from './components/Perfil';
 import SobreMi from './components/SobreMi';
