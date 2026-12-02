@@ -42,7 +42,7 @@ function Formacion() {
                             </h5>
 
                             <p className="card-text">
-                                Bachillerato académico.
+                                Bachillerato académico y tecnico.
                             </p>
 
                             <span className="badge bg-warning text-dark">

@@ -25,7 +25,7 @@ function Footer() {
                     <i className="bi bi-instagram fs-4"></i>
                 </a>
 
-                <a href="mailto:mariafernanda@gmail.com"
+                <a href="carolcollantes638@gmail.com"
                    className="text-white mx-2">
                     <i className="bi bi-envelope fs-4"></i>
                 </a>

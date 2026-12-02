@@ -1,4 +1,5 @@
 
+import '../App.css';
 
 import Contacto from "./components/Contacto";
 import Navbar from './components/Navbar';
@@ -21,7 +22,10 @@ function App() {
 
             <Habilidades />
 
+            <Contacto/>
+
             <Footer />
+
         </>
     );
 }

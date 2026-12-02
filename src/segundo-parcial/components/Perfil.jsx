@@ -1,4 +1,4 @@
-import miFoto from './mi-foto.jpeg';
+import miFoto from "../../assets/mi-foto.jpeg";
 function Perfil() {
     return (
         <section id="perfil" className="container py-5">
@@ -8,10 +8,10 @@ function Perfil() {
                 <div className="col-md-4 text-center">
 
                     <img
-                       src={miFoto} 
-                       className="img-fluid rounded-circle shadow" 
-                     style={{ width: "230px", height: "230px", objectFit: "cover" }} 
-                     alt="Fotografía de perfil"
+                       src={miFoto}
+  className="img-fluid rounded-circle shadow"
+  style={{ width: "230px", height: "230px", objectFit: "cover" }}
+  alt="Fotografía de perfil"
                     />
 
                 </div>
@@ -37,10 +37,7 @@ function Perfil() {
                         con mi aprendizaje y crecimiento profesional.
                     </p>
 
-                    <a href="mailto:mariafernanda@gmail.com"
-                       className="btn btn-primary">
-                        <i className="bi bi-envelope"></i> Contactarme
-                    </a>
+                  
 
                 </div>
 

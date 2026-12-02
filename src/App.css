@@ -1,48 +1,307 @@
 
-.contenedor-principal {
-  max-width: 600px;
-  margin: 40px auto;
-  padding: 20px;
-  background-color: #1e1e2e;
-  color: #cdd6f4;
-  border-radius: 12px;
-  text-align: center;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+/* =========================================
+   1. ESTILO GENERAL
+========================================= */
+
+* {
+    box-sizing: border-box;
 }
 
-.titulo {
-  color: #89b4fa;
-  font-size: 2rem;
-  margin-bottom: 20px;
+body {
+    background-color: #F2F2F2;
+    color: #595959 !important;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
 }
 
-.imagen-perfil {
-  width: 100%;
-  max-width: 350px;
-  height: auto;
-  border-radius: 8px;
-  border: 2px solid #89b4fa;
+/* =========================================
+   2. BARRA DE NAVEGACIÓN
+========================================= */
+
+.navbar {
+    background-color: #E0E0E0 !important;
+    padding: 16px;
+    border-bottom: 1px solid #CCCCCC;
 }
 
-.descripcion {
-  font-size: 1.1rem;
-  line-height: 1.6;
-  margin-top: 15px;
+.navbar-brand,
+.nav-link {
+    color: #404040 !important;
+    font-weight: 600;
 }
 
-.seccion-hobbies h2 {
-  color: #a6e3a1;
+.nav-link:hover,
+.navbar-brand:hover {
+    color: #777777 !important;
 }
 
-.seccion-hobbies ul {
-  list-style: none;
-  padding: 0;
+/* =========================================
+   3. SECCIONES
+========================================= */
+
+section {
+    padding: 60px 20px;
 }
 
-.seccion-hobbies li {
-  background-color: #313244;
-  margin: 5px 0;
-  padding: 8px;
-  border-radius: 5px;
+/* =========================================
+   4. TODOS LOS TÍTULOS
+========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #333333 !important;
+    font-weight: 700;
+}
+
+/* Nombre principal */
+#perfil h1,
+#perfil h2,
+#perfil h3,
+#perfil .nombre,
+#perfil .nombre span {
+    color: #292929 !important;
+}
+
+/* Sobre mí */
+#sobremi h1,
+#sobremi h2,
+#sobremi h3 {
+    color: #333333 !important;
+}
+
+/* Formación académica */
+#formacion h1,
+#formacion h2,
+#formacion h3 {
+    color: #333333 !important;
+}
+
+/* Mis habilidades */
+#habilidades h1,
+#habilidades h2,
+#habilidades h3 {
+    color: #333333 !important;
+}
+
+/* =========================================
+   5. PÁRRAFOS Y TEXTOS
+========================================= */
+
+p,
+span,
+li,
+label,
+small,
+strong {
+    color: #595959;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* =========================================
+   6. TARJETAS
+========================================= */
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   7. BOTONES
+========================================= */
+
+.btn-primary {
+    background-color: #555555 !important;
+    border-color: #555555 !important;
+    color: #FFFFFF !important;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background-color: #333333 !important;
+    border-color: #333333 !important;
+    color: #FFFFFF !important;
+}
+
+/* =========================================
+   8. HABILIDADES Y BARRAS
+========================================= */
+
+.progress {
+    background-color: #E0E0E0 !important;
+    height: 12px;
+    border-radius: 10px;
+}
+
+.progress-bar {
+    background-color: #777777 !important;
+}
+
+/* =========================================
+   9. ENLACES
+========================================= */
+
+a {
+    color: #555555 !important;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #222222 !important;
+}
+
+/* =========================================
+   10. ICONOS
+========================================= */
+
+i,
+.bi {
+    color: #666666 !important;
+}
+
+/* Iconos dentro de botones */
+.btn-primary i,
+.btn-primary .bi {
+    color: #FFFFFF !important;
+}
+
+/* =========================================
+   11. IMÁGENES
+========================================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* =========================================
+   12. PIE DE PÁGINA
+========================================= */
+
+footer {
+    background-color: #333333 !important;
+    color: #FFFFFF !important;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer p,
+footer a,
+footer i,
+footer span,
+footer h1,
+footer h2,
+footer h3 {
+    color: #FFFFFF !important;
+}
+
+footer a:hover {
+    color: #CCCCCC !important;
+}
+
+/* =========================================
+   13. COLORES DE TEXTO DE BOOTSTRAP
+========================================= */
+
+.text-primary,
+.text-info,
+.text-success,
+.text-warning,
+.text-danger {
+    color: #595959 !important;
+}
+
+/* =========================================
+   14. FONDOS DE BOOTSTRAP
+========================================= */
+
+.bg-primary,
+.bg-info,
+.bg-success,
+.bg-warning,
+.bg-danger {
+    background-color: #D9D9D9 !important;
+    color: #333333 !important;
+}
+
+/* =========================================
+   15. BORDES
+========================================= */
+
+.border-primary,
+.border-info,
+.border-success,
+.border-warning,
+.border-danger {
+    border-color: #CCCCCC !important;
+}
+
+/* =========================================
+   16. TABLETAS
+========================================= */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 40px 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .container {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   17. CELULARES
+========================================= */
+
+@media (max-width: 576px) {
+
+    section {
+        padding: 30px 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+    img {
+        max-width: 100%;
+    }
 }
